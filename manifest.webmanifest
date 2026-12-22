@@ -1,0 +1,18 @@
+{
+  "name": "Pas à Pas — Ma routine bien-être",
+  "short_name": "Pas à Pas",
+  "description": "Une routine douce, claire et progressive pour prendre soin de son foie au quotidien.",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F5EE",
+  "theme_color": "#2D6A4F",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
